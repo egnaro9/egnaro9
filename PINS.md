@@ -11,7 +11,7 @@ vac-protocol's README and the profile README's suite table).
 | 3 | **model-drift** | Longest-running live surface: a public board with daily runs shows sustained operation, not a one-shot project. Pin it once its auto-filed drift alerts are triaged. |
 | 4 | **reference-fleet** | The answer key: six certified defect models plus the live audit board; the most self-explanatory demo of "measure the benchmark". |
 | 5 | **agent-certlab** | Capability contracts for coding agents with replayable evidence: eight certifications, five of them earned entirely inside GitHub Actions. |
-| 6 | **vac-protocol** | The trust layer over everything else: protocol, stdlib-only verifier, and the live registry (12 accepted claims from 5 issuers, all my own repos; 11 of 12 replayed green on 2026-10-19). |
+| 6 | **vac-protocol** | The trust layer over everything else: protocol, stdlib-only verifier, and the live registry (12 registered claims from 5 issuers, all my own repos; 11 accepted and replaying green weekly, model-drift/vac invalidated since the 2026-10-19 replay). |
 
 Alternative for slot 6 while the registry replay is not fully green: **deadgate**, the
 linter for CI checks that cannot fail.

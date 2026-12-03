@@ -11,7 +11,7 @@ The format: sha256-pinned artifacts, mandatory limitations, and the exact comman
 
 | Repo | What it is |
 | --- | --- |
-| **[vac-protocol](https://github.com/egnaro9/vac-protocol)** | **VAC: Verifiable Agent Claims.** A capability claim ships as an evidence bundle: sha256-pinned artifacts, mandatory limitations, declared numbers a stdlib-only verifier recomputes offline. The [**registry**](https://erikhill.dev/vac-protocol/) holds 12 accepted claims from 5 issuers, all of them my own repos, re-verified before every deploy and replayed weekly in CI: 11 of 12 replayed green on 2026-10-19. |
+| **[vac-protocol](https://github.com/egnaro9/vac-protocol)** | **VAC: Verifiable Agent Claims.** A capability claim ships as an evidence bundle: sha256-pinned artifacts, mandatory limitations, declared numbers a stdlib-only verifier recomputes offline. The [**registry**](https://erikhill.dev/vac-protocol/) holds 12 registered claims from 5 issuers, all of them my own repos, re-verified before every deploy and replayed weekly in CI: 11 accepted and replaying green weekly, with model-drift/vac invalidated (weekly replay red since 2026-10-19). |
 | **[agent-certlab](https://github.com/egnaro9/agent-certlab)** | Capability contracts for coding agents: seeded, known defects; grading only the artifacts left on disk, never the agent's own account. Two agents certified, and five of eight contracts earned entirely inside GitHub Actions. [**COMPARISON.md**](https://github.com/egnaro9/agent-certlab/blob/main/COMPARISON.md) is the index. |
 | **[reference-fleet](https://github.com/egnaro9/reference-fleet)** | Certified reference models: six deterministic models, each broken in exactly **one documented way** at a stated, seeded rate. Point a benchmark at the fleet and you measure the benchmark. [**Audit board**](https://erikhill.dev/reference-fleet/). |
 | **[evalmut](https://github.com/egnaro9/evalmut)** | Mutation testing for eval graders: inject a known defect mined from a real failure into an output your grader passed. If the grader stays green, that hole ships green. No LLM-as-judge. [**Paper**](https://github.com/egnaro9/evalmut/blob/main/paper/evalmut.pdf) (August 2026 snapshot; the README has the current numbers). |
@@ -44,4 +44,4 @@ Everything else is at [**erikhill.dev**](https://erikhill.dev), including two me
 
 [Portfolio](https://erikhill.dev) · [LinkedIn](https://linkedin.com/in/erik-hill-98895575) · [dev.to](https://dev.to/AgentDev9) · [X](https://x.com/AgentDev9)
 
-*Open to remote (US) roles or relocation, in AI evaluation, ML test / SDET, backend, or applied AI engineering.*
+*Summerville, SC. Open to remote (US) roles or relocation, including Texas, in AI evaluation, ML test / SDET, backend, or applied AI engineering.*
